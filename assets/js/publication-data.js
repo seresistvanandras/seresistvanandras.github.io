@@ -81,6 +81,7 @@ window.PUBLICATIONS = [
     ],
     "venue": "ACM CCS 2025 · Distinguished Paper Award",
     "pdf": "assets/papers/forking-randao-2025.pdf",
+    "project": "forking-randao.html",
     "sources": [
       {
         "label": "ePrint",
@@ -138,6 +139,7 @@ window.PUBLICATIONS = [
     ],
     "venue": "ACM AsiaCCS 2025",
     "pdf": "assets/papers/poqeth-2025.pdf",
+    "project": "poqeth.html",
     "sources": [
       {
         "label": "ePrint",

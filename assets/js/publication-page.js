@@ -24,6 +24,7 @@
   const slug = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const permalink = document.getElementById('paper-permalink');
+  const projectLink = document.getElementById('paper-project');
   let openingFromHash = false;
 
   [...new Set(publications.map(paper => paper.year))].sort((a, b) => b - a)
@@ -42,6 +43,8 @@
     pdf.href = paper.pdf;
     pdf.download = '';
     pdf.textContent = paper.pdfLabel || 'Download PDF ↗';
+    projectLink.hidden = !paper.project;
+    if (paper.project) projectLink.href = paper.project;
     const hash = `paper-${slug(paper.title)}`;
     permalink.href = `#${hash}`;
     if (!openingFromHash && location.hash !== `#${hash}`) history.replaceState(null, '', `#${hash}`);
@@ -75,6 +78,11 @@
     card.append(title);
     card.append(element('div', 'authors', paper.authors.join(', ')));
     const links = element('div', 'links');
+    if (paper.project) {
+      const project = element('a', '', 'Project page');
+      project.href = paper.project;
+      links.append(project);
+    }
     const localPdf = element('a', '', paper.pdfLabel || 'Local PDF');
     localPdf.href = paper.pdf;
     localPdf.download = '';

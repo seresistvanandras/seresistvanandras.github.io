@@ -4,7 +4,7 @@ document.querySelectorAll('header nav').forEach((nav, index) => {
       ['Home', 'index.html'], ['Papers', 'publications.html'], ['Talks', 'talks.html'],
       ['Collaborations', 'collaborations.html'], ['Press & Media', 'press.html'],
       ['Teaching', 'teaching.html'], ['Advising', 'advising.html'],
-      ['Contact', 'contact.html'], ['CV', 'https://istvanseres.web.elte.hu/istvanseres.pdf']
+      ['Contact', 'contact.html'], ['CV', 'assets/CV/Istvan_Andras_Seres_CV.pdf']
     ];
     const currentPage = location.pathname.split('/').filter(Boolean).pop() || 'index.html';
     const brand = document.createElement('a');

@@ -16,6 +16,12 @@
     authors.textContent = paper.authors.join(', ');
     const links = document.createElement('div');
     links.className = 'links';
+    if (paper.project) {
+      const project = document.createElement('a');
+      project.href = paper.project;
+      project.textContent = 'Project page';
+      links.append(project);
+    }
     const pdf = document.createElement('a');
     pdf.href = paper.pdf;
     pdf.download = '';
