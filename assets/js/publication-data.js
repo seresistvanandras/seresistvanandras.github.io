@@ -1,5 +1,33 @@
 window.PUBLICATIONS = [
   {
+    "year": 2026,
+    "title": "Briber’s Paradise: Bribing Digital Identities With Digital Currencies",
+    "authors": [
+      "Bence Soóki-Tóth",
+      "Ábel Nagy",
+      "Aljosha Judmayer",
+      "István András Seres",
+      "Nicholas Stifter",
+      "Stephen Newman",
+      "Gergely Biczók"
+    ],
+    "venue": "Preprint",
+    "pdf": "assets/papers/bribers-paradise.pdf",
+    "sources": [
+      {
+        "label": "arXiv",
+        "href": "https://arxiv.org/abs/2612.11956"
+      }
+    ],
+    "featured": true,
+    "abstract": "We study how verifiable digital credentials and programmable payments create bribery risks for digital identity systems, including the European Union Digital Identity Wallet. We develop a general model, examine four scenarios, and discuss how cryptographic and protocol design can reduce those risks while preserving privacy.",
+    "topics": [
+      "Cryptography",
+      "Privacy",
+      "Blockchain security"
+    ]
+  },
+  {
     "year": 2025,
     "title": "A Tattered Cloak of Invisibility: Measuring Anonymity Loss in Railgun on Ethereum",
     "authors": [
@@ -254,7 +282,7 @@ window.PUBLICATIONS = [
       "Alireza Kavousi",
       "István András Seres"
     ],
-    "venue": "IACR ePrint 2025/443",
+    "venue": "Accepted at ACNS (Applied Cryptography and Network Security)",
     "pdf": "assets/papers/homomorphic-witness-encryption.pdf",
     "sources": [
       {
