@@ -10,7 +10,11 @@
     venue.textContent = `${paper.year} · ${paper.venue}`;
     const title = document.createElement('div');
     title.className = 'title';
-    title.textContent = paper.title;
+    const link = document.createElement('a');
+    link.className = 'paper-open';
+    link.href = `publications.html#paper-${window.paperSlug(paper.title)}`;
+    link.textContent = paper.title;
+    title.append(link);
     const authors = document.createElement('div');
     authors.className = 'authors';
     authors.textContent = paper.authors.join(', ');

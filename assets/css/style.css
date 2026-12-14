@@ -105,3 +105,12 @@ footer{max-width:var(--max);margin:auto;border-top:1px solid var(--line);padding
   font: 13px/1.5 ui-monospace, monospace;
   resize: vertical;
 }
+
+#paper-related ul{padding-left:20px;font-size:14px}
+#paper-related li+li{margin-top:6px}
+.paper-dialog #paper-citation{margin-top:20px;padding-top:15px;border-top:1px solid var(--line);font-size:14px}
+#paper-citation summary{cursor:pointer;font-weight:700;color:var(--orange-dark)}
+#paper-citation textarea{display:block;width:100%;margin:12px 0;padding:12px;background:var(--soft);border:1px solid var(--line);border-radius:8px;font:13px/1.5 monospace;resize:vertical}
+#paper-citation button{cursor:pointer;border:1px solid var(--line);border-radius:7px;background:white;padding:8px 12px;color:var(--ink);font-weight:700;margin-right:12px}
+#paper-citation button:hover{background:var(--soft)}
+#paper-citation [role=status]{display:block;margin-top:6px}

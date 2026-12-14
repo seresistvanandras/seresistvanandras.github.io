@@ -13,6 +13,12 @@ window.PUBLICATIONS = [
     ],
     "venue": "Preprint",
     "pdf": "assets/papers/bribers-paradise.pdf",
+    "related": [
+      {
+        "label": "Help Net Security · EU wallet credentials and bribery",
+        "href": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/"
+      }
+    ],
     "sources": [
       {
         "label": "arXiv",
@@ -28,7 +34,7 @@ window.PUBLICATIONS = [
     ]
   },
   {
-    "year": 2025,
+    "year": 2026,
     "title": "A Tattered Cloak of Invisibility: Measuring Anonymity Loss in Railgun on Ethereum",
     "authors": [
       "Kanan Huseynov",
@@ -85,6 +91,12 @@ window.PUBLICATIONS = [
     ],
     "venue": "Preprint · IACR ePrint 2026/832",
     "pdf": "assets/papers/private-delegation-accumulators-2026.pdf",
+    "related": [
+      {
+        "label": "Talk · Private Delegation of (Non-)Membership Proof Updates in Cryptographic Accumulators: Applications to Revocable Anonymous Credentials",
+        "href": "talks.html#talk-private-delegation-of-non-membership-proof-updates-in-cryptographic-accumulators-applications-to-revocable-anonymous-credentials"
+      }
+    ],
     "sources": [
       {
         "label": "ePrint",
@@ -109,6 +121,27 @@ window.PUBLICATIONS = [
     ],
     "venue": "ACM CCS 2025 · Distinguished Paper Award",
     "pdf": "assets/papers/forking-randao-2025.pdf",
+    "related": [
+      {
+        "label": "Telex · Ethereum randomness (Hungarian)",
+        "href": "https://telex.hu/techtud/2025/07/31/bme-elte-kutatas-ethereum-blokklanc-sebezhetoseg"
+      },
+      {
+        "label": "Talk · Forking the RANDAO: Manipulating Ethereum’s Distributed Randomness Beacon",
+        "href": "talks.html#talk-forking-the-randao-manipulating-ethereum-s-distributed-randomness-beacon"
+      },
+      {
+        "label": "Talk · Manipulating and Fixing the RANDAO, Ethereum’s Distributed Randomness Beacon Protocol",
+        "href": "talks.html#talk-manipulating-and-fixing-the-randao-ethereum-s-distributed-randomness-beacon-protocol"
+      }
+    ],
+    "citation": {
+      "booktitle": "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security",
+      "year": "2025",
+      "pages": "873--887",
+      "publisher": "ACM",
+      "doi": "10.1145/3719027.3744852"
+    },
     "project": "forking-randao.html",
     "sources": [
       {
@@ -135,6 +168,15 @@ window.PUBLICATIONS = [
     ],
     "venue": "Financial Cryptography and Data Security 2026",
     "pdf": "assets/papers/bribing-contracts-2025.pdf",
+    "related": [
+      {
+        "label": "Talk · Trustless Consensus Manipulation Through Bribing Contracts",
+        "href": "talks.html#talk-trustless-consensus-manipulation-through-bribing-contracts"
+      }
+    ],
+    "citation": {
+      "booktitle": "Financial Cryptography and Data Security 2026"
+    },
     "pdfLabel": "Local preprint PDF",
     "sources": [
       {
@@ -167,6 +209,19 @@ window.PUBLICATIONS = [
     ],
     "venue": "ACM AsiaCCS 2025",
     "pdf": "assets/papers/poqeth-2025.pdf",
+    "related": [
+      {
+        "label": "Talk · poqeth: Efficient, post-quantum signature verification on Ethereum",
+        "href": "talks.html#talk-poqeth-efficient-post-quantum-signature-verification-on-ethereum"
+      }
+    ],
+    "citation": {
+      "booktitle": "Proceedings of the 20th ACM Asia Conference on Computer and Communications Security",
+      "year": "2025",
+      "pages": "327--343",
+      "publisher": "ACM",
+      "doi": "10.1145/3708821.3736193"
+    },
     "project": "poqeth.html",
     "sources": [
       {
@@ -190,6 +245,9 @@ window.PUBLICATIONS = [
     ],
     "venue": "Africacrypt 2025",
     "pdf": "assets/papers/behemoth-2025.pdf",
+    "citation": {
+      "booktitle": "Africacrypt 2025"
+    },
     "sources": [
       {
         "label": "ePrint",
@@ -211,6 +269,15 @@ window.PUBLICATIONS = [
     ],
     "venue": "IEEE ICBC 2025 · Scholar’s 2022 preprint title: “Towards Measuring the Fungibility and Anonymity of Cryptocurrencies”",
     "pdf": "assets/papers/traceability-cryptocurrencies-2025.pdf",
+    "related": [
+      {
+        "label": "Talk · Towards Measuring the Traceability of Cryptocurrencies",
+        "href": "talks.html#talk-towards-measuring-the-traceability-of-cryptocurrencies"
+      }
+    ],
+    "citation": {
+      "booktitle": "IEEE ICBC 2025"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -237,6 +304,15 @@ window.PUBLICATIONS = [
     ],
     "venue": "CT-RSA 2025",
     "pdf": "assets/papers/hash-class-groups-2025.pdf",
+    "related": [
+      {
+        "label": "Talk · How (not) to hash into class groups of imaginary quadratic fields?",
+        "href": "talks.html#talk-how-not-to-hash-into-class-groups-of-imaginary-quadratic-fields"
+      }
+    ],
+    "citation": {
+      "booktitle": "CT-RSA 2025"
+    },
     "sources": [
       {
         "label": "ePrint",
@@ -259,6 +335,10 @@ window.PUBLICATIONS = [
     ],
     "venue": "Applicable Algebra in Engineering, Communication and Computing · Google Scholar year 2025",
     "pdf": "assets/papers/legendre-prf.pdf",
+    "citation": {
+      "journal": "Applicable Algebra in Engineering, Communication and Computing",
+      "doi": "10.1007/s00200-023-00599-2"
+    },
     "sources": [
       {
         "label": "Publisher",
@@ -284,6 +364,9 @@ window.PUBLICATIONS = [
     ],
     "venue": "Accepted at ACNS (Applied Cryptography and Network Security)",
     "pdf": "assets/papers/homomorphic-witness-encryption.pdf",
+    "citation": {
+      "booktitle": "ACNS (Applied Cryptography and Network Security)"
+    },
     "sources": [
       {
         "label": "ePrint",
@@ -310,6 +393,15 @@ window.PUBLICATIONS = [
     ],
     "venue": "ACM CCS 2024",
     "pdf": "assets/papers/atomic-fair-data-exchange.pdf",
+    "related": [
+      {
+        "label": "a16z Frontier · Fair data exchange",
+        "href": "https://a16zfrontier.com/posts/article/new-paper-alert-fair-data-exchange/"
+      }
+    ],
+    "citation": {
+      "booktitle": "ACM CCS 2024"
+    },
     "sources": [
       {
         "label": "ePrint",
@@ -333,6 +425,9 @@ window.PUBLICATIONS = [
     ],
     "venue": "IEEE ICBC 2024",
     "pdf": "assets/papers/spatiotemporal-bitcoin.pdf",
+    "citation": {
+      "booktitle": "IEEE ICBC 2024"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -354,6 +449,9 @@ window.PUBLICATIONS = [
     ],
     "venue": "ACM Web Conference 2024 Companion",
     "pdf": "assets/papers/umbra-anonymity.pdf",
+    "citation": {
+      "booktitle": "ACM Web Conference 2024 Companion"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -445,6 +543,16 @@ window.PUBLICATIONS = [
     ],
     "venue": "Financial Cryptography 2024 · Scholar year 2023",
     "pdf": "assets/papers/naysayer-proofs.pdf",
+    "related": [
+      {
+        "label": "a16z Frontier · Naysayer proofs",
+        "href": "https://a16zfrontier.com/posts/article/new-paper-alert-naysayer-proofs/"
+      }
+    ],
+    "citation": {
+      "booktitle": "Financial Cryptography 2024",
+      "year": 2024
+    },
     "sources": [
       {
         "label": "Proceedings PDF",
@@ -467,6 +575,15 @@ window.PUBLICATIONS = [
     ],
     "venue": "Financial Cryptography 2022",
     "pdf": "assets/papers/false-positive-fuzzy-detection-2022.pdf",
+    "related": [
+      {
+        "label": "Talk · The Effect of False Positives: Why Fuzzy Message Detection Leads to Fuzzy Privacy Guarantees?",
+        "href": "talks.html#talk-the-effect-of-false-positives-why-fuzzy-message-detection-leads-to-fuzzy-privacy-guarantees"
+      }
+    ],
+    "citation": {
+      "booktitle": "Financial Cryptography 2022"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -518,6 +635,11 @@ window.PUBLICATIONS = [
     ],
     "venue": "PhD thesis · Google Scholar year 2022",
     "pdf": "assets/papers/phd-thesis-cryptocurrency-security.pdf",
+    "citation": {
+      "school": "Eötvös Loránd University",
+      "year": 2023,
+      "doi": "10.15476/ELTE.2023.074"
+    },
     "sources": [
       {
         "label": "ELTE repository",
@@ -542,6 +664,9 @@ window.PUBLICATIONS = [
     ],
     "venue": "USENIX Security 2022 · Distinguished Paper Award",
     "pdf": "assets/papers/private-signaling-2022.pdf",
+    "citation": {
+      "booktitle": "USENIX Security 2022"
+    },
     "sources": [
       {
         "label": "USENIX",
@@ -563,6 +688,15 @@ window.PUBLICATIONS = [
     ],
     "venue": "Rad Hrvatske akademije znanosti i umjetnosti · Mathematical Sciences",
     "pdf": "assets/papers/low-order-rsa.pdf",
+    "related": [
+      {
+        "label": "Talk · A Note on Low Order Assumptions in RSA Groups",
+        "href": "talks.html#talk-a-note-on-low-order-assumptions-in-rsa-groups"
+      }
+    ],
+    "citation": {
+      "journal": "Rad Hrvatske akademije znanosti i umjetnosti · Mathematical Sciences"
+    },
     "sources": [
       {
         "label": "ePrint",
@@ -586,6 +720,15 @@ window.PUBLICATIONS = [
     ],
     "venue": "IEEE DAPPS 2021",
     "pdf": "assets/papers/blockchain-watching-you.pdf",
+    "related": [
+      {
+        "label": "HUN-REN SZTAKI · Ethereum privacy",
+        "href": "https://sztaki.hun-ren.hu/en/current/news/2020/blockchain-watching-you-profiling-and-deanonymizing-ethereum-users"
+      }
+    ],
+    "citation": {
+      "booktitle": "IEEE DAPPS 2021"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -609,6 +752,19 @@ window.PUBLICATIONS = [
     ],
     "venue": "Cryptoeconomic Systems 2021",
     "pdf": "assets/papers/wabisabi-2021.pdf",
+    "related": [
+      {
+        "label": "Bitcoin Magazine · WabiSabi vulnerability report",
+        "href": "https://bitcoinmagazine.com/technical/wabisabi-deanonymization-vulnerability-disclosed"
+      },
+      {
+        "label": "CoinDesk · Wasabi Wallet interview",
+        "href": "https://www.coindesk.com/tech/2020/08/27/wasabi-wallet-is-revamping-its-coinjoin-design-to-allow-bitcoin-mixing-with-differing-values"
+      }
+    ],
+    "citation": {
+      "journal": "Cryptoeconomic Systems"
+    },
     "sources": [
       {
         "label": "ePrint",
@@ -629,6 +785,9 @@ window.PUBLICATIONS = [
     ],
     "venue": "IEEE International Conference on Blockchain 2020",
     "pdf": "assets/papers/blockchain-metatransactions.pdf",
+    "citation": {
+      "booktitle": "IEEE International Conference on Blockchain 2020"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -653,6 +812,23 @@ window.PUBLICATIONS = [
     ],
     "venue": "Mathematical Research for Blockchain Economy · 2020",
     "pdf": "assets/papers/topological-lightning.pdf",
+    "related": [
+      {
+        "label": "Talk · The Topology of Bitcoin’s Lightning Network (The Shape of Lightning)",
+        "href": "talks.html#talk-the-topology-of-bitcoin-s-lightning-network-the-shape-of-lightning"
+      },
+      {
+        "label": "Talk · Topological Analysis of the Lightning Network",
+        "href": "talks.html#talk-topological-analysis-of-the-lightning-network"
+      },
+      {
+        "label": "Talk · Topological Analysis of Bitcoin’s Lightning Network",
+        "href": "talks.html#talk-topological-analysis-of-bitcoin-s-lightning-network"
+      }
+    ],
+    "citation": {
+      "booktitle": "Mathematical Research for Blockchain Economy"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -675,6 +851,9 @@ window.PUBLICATIONS = [
     ],
     "venue": "IEEE European Symposium on Security and Privacy Workshops 2020",
     "pdf": "assets/papers/cryptowills.pdf",
+    "citation": {
+      "booktitle": "IEEE European Symposium on Security and Privacy Workshops 2020"
+    },
     "sources": [
       {
         "label": "ePrint",
@@ -697,6 +876,19 @@ window.PUBLICATIONS = [
     ],
     "venue": "Cryptoeconomic Systems · 2019 preprint",
     "pdf": "assets/papers/lightning-traffic-analysis.pdf",
+    "related": [
+      {
+        "label": "Bitcoin Magazine · Lightning Network interview",
+        "href": "https://bitcoinmagazine.com/technical/lightning-network-traffic-analysis-raises-questions-fees-privacy"
+      },
+      {
+        "label": "HUN-REN SZTAKI · Lightning Network research",
+        "href": "https://sztaki.hun-ren.hu/en/current/news/2019/hungarian-researchers-found-flaws-lightning-network"
+      }
+    ],
+    "citation": {
+      "note": "Preprint"
+    },
     "sources": [
       {
         "label": "arXiv",
@@ -719,6 +911,12 @@ window.PUBLICATIONS = [
     ],
     "venue": "IACR ePrint 2019/563",
     "pdf": "assets/papers/sharelock.pdf",
+    "related": [
+      {
+        "label": "Talk · ShareLock: Financial Privacy-enhancing NOW!",
+        "href": "talks.html#talk-sharelock-financial-privacy-enhancing-now"
+      }
+    ],
     "sources": [
       {
         "label": "ePrint",
@@ -742,6 +940,17 @@ window.PUBLICATIONS = [
     ],
     "venue": "Tokenomics 2019 · OASIcs 2020",
     "pdf": "assets/papers/mixeth.pdf",
+    "related": [
+      {
+        "label": "Talk · MixEth: Efficient, Trustless Coin Mixing Service for Ethereum",
+        "href": "talks.html#talk-mixeth-efficient-trustless-coin-mixing-service-for-ethereum"
+      }
+    ],
+    "citation": {
+      "booktitle": "Tokenomics 2019",
+      "year": 2020,
+      "doi": "10.4230/OASIcs.Tokenomics.2019.13"
+    },
     "sources": [
       {
         "label": "Dagstuhl",
@@ -754,4 +963,7 @@ window.PUBLICATIONS = [
       "Privacy"
     ]
   }
-];
+].sort((a, b) => b.year - a.year);
+
+window.paperSlug = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+  .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

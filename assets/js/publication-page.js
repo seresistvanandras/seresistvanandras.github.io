@@ -21,8 +21,69 @@
     item.value = value;
     select.append(item);
   };
-  const slug = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const slug = window.paperSlug;
+  const normalize = text => text.normalize('NFKD').toLowerCase()
+    .replace(/[\u0300-\u036f'’‘]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+  const citation = document.getElementById('paper-citation');
+  const preview = citation.querySelector('textarea');
+  const status = citation.querySelector('[role="status"]');
+  const download = citation.querySelector('a');
+  citation.querySelector('button').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(preview.value);
+      status.textContent = 'Copied.';
+    } catch {
+      preview.focus();
+      preview.select();
+      status.textContent = 'Citation selected. Press Ctrl+C or ⌘C to copy.';
+    }
+  });
+
+  function setCitation(paper) {
+    const url = paper.sources[0]?.href || new URL(paper.pdf, 'https://seresistvanandras.github.io/').href;
+    const fields = {year: paper.year, ...paper.citation};
+    const type = fields.booktitle ? 'inproceedings' : fields.journal ? 'article'
+      : fields.school ? 'phdthesis' : 'misc';
+    if (type === 'misc') {
+      if (url.includes('arxiv.org/abs/')) {
+        fields.archivePrefix = 'arXiv';
+        fields.eprint = url.split('/abs/')[1];
+      } else if (url.includes('eprint.iacr.org/')) {
+        fields.howpublished = 'Cryptology ePrint Archive, Report ' + url.split('.org/')[1];
+      }
+    }
+    const surname = slug(paper.authors[0].split(' ').pop());
+    const words = slug(paper.title).split('-').filter(word => !['a','an','the'].includes(word));
+    const key = surname + fields.year + words.slice(0, 2).join('');
+    const author = paper.authors.map(name => name === 'Tomás De Mattey' ? 'De Mattey, Tomás' : name).join(' and ');
+    const entry = {author, title: `{${paper.title}}`, ...fields, url};
+    const lines = Object.entries(entry).map(([name, value]) => `  ${name} = {${value}}`);
+    preview.value = `@${type}{${key},\n${lines.join(',\n')}\n}`;
+    download.href = 'data:application/x-bibtex;charset=utf-8,' + encodeURIComponent(preview.value + '\n');
+    download.download = key + '.bib';
+    citation.open = false;
+    status.textContent = '';
+  }
+
+  const related = document.getElementById('paper-related');
+  function setRelated(links = []) {
+    related.hidden = !links.length;
+    const items = related.querySelector('ul');
+    items.replaceChildren();
+    for (const {label, href} of links) {
+      const item = element('li');
+      const link = element('a', '', label);
+      link.href = href;
+      if (href.startsWith('https://')) {
+        link.target = '_blank';
+        link.rel = 'noopener';
+      }
+      item.append(link);
+      items.append(item);
+    }
+  }
+
   const permalink = document.getElementById('paper-permalink');
   const projectLink = document.getElementById('paper-project');
   let openingFromHash = false;
@@ -39,6 +100,9 @@
     dialog.querySelector('.paper-dialog-venue').textContent = paper.venue;
     dialog.querySelector('.paper-dialog-authors').textContent = paper.authors.join(', ');
     dialog.querySelector('.paper-dialog-abstract').textContent = paper.abstract;
+    setCitation(paper);
+    setRelated(paper.related);
+    dialog.scrollTop = 0;
     const pdf = dialog.querySelector('.paper-pdf');
     pdf.href = paper.pdf;
     pdf.download = '';
@@ -66,8 +130,8 @@
     card.dataset.year = String(paper.year);
     card.dataset.authors = JSON.stringify(paper.authors);
     card.dataset.topics = JSON.stringify(paper.topics || []);
-    card.dataset.search = [paper.title, paper.abstract, paper.venue, ...(paper.aliases || []), ...paper.authors]
-      .join(' ').toLocaleLowerCase();
+    card.dataset.search = normalize([paper.title, ...(paper.topics || []), paper.abstract, paper.venue, ...(paper.aliases || []), ...paper.authors]
+      .join(' '));
     card.append(element('div', 'venue', paper.venue));
     const title = element('div', 'title');
     const trigger = element('button', 'paper-open', paper.title);
@@ -101,7 +165,7 @@
   });
 
   const filterPapers = () => {
-    const query = searchInput.value.trim().toLocaleLowerCase();
+    const query = normalize(searchInput.value);
     let matches = 0;
     list.querySelectorAll('.paper-card').forEach(card => {
       const authors = JSON.parse(card.dataset.authors);
